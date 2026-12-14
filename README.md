@@ -78,4 +78,4 @@ O pacote `wgpu-native` utilizado é da versão [v29.0.1.1](https://github.com/gf
 
 ## Aviso sobre arquivos do jogo
 
-A ISO, os arquivos extraídos do jogo, os caches e os dados pessoais não devem ser incluídos em commits ou distribuições do projeto. Compartilhe apenas os arquivos de código e os componentes que você tem autorização para distribuir.
+A ISO, os arquivos extraídos do jogo, os caches e os dados pessoais não são distribuidos no projeto.
